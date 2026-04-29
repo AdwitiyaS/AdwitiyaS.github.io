@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--merriweathergooglefontconnector-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap" rel="stylesheet">
+    <!--connection to stylesheet-->
+    <link rel="stylesheet" href="styles.css">
+    <!---cdnfontawesomelink--->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Portfolio</title>
+</head>
+<body>
+
+    
+
+    <!--NAVBAR-->
+    <nav>
+        <div class="left">
+            <a href="/">Adwitiya Sinha</a>
+
+        </div>
+        <div class="right">
+            <a href="http://github.com/AdwitiyaS" target="_blank" rel="noopener noreferrer">
+                <i class="fa-brands fa-github"></i>
+                <span>GitHub</span>
+            </a>
+            <a href="http://www.linkedin.com/in/adwitiya-sinha-" target="_blank" rel="noopener noreferrer">
+                <i class="fa-brands fa-square-linkedin"></i>
+                <span>LinkedIn</span>
+            </a>
+            <a href="mailto:adwitiyasinha25@gmail.com" target="_blank" rel="noopener noreferrer">
+                <i class="fa-solid fa-envelope"></i>
+                <span>Email</span>
+            </a>
+        </div>
+    </nav>
+    <main>
+    <!--section 1: Hero-->
+    <section class="hero-section">
+    <div class="text">
+        <h2>Hi, I'm Adwitiya Sinha</h2>
+        
+        <p>
+            I'm a Computer Science student passionate about building at the intersection 
+            of AI, research, and creativity.
+        </p>
+        <div class="links">
+            
+            <a href="#projects">
+                <i class="fa-solid fa-diagram-project"></i>
+                <span>Projects</span>
+            </a>
+            <a href="#skills">
+                <i class="fa-solid fa-code"></i>
+                <span>Skills</span>
+            </a>
+            
+            <a href="#research">
+                <i class="fa-solid fa-file-lines"></i>
+                <span>Research</span>
+            </a>
+            <a href="#achievements">
+                <i class="fa-solid fa-trophy"></i>
+                <span>Achievements</span>
+            </a>
+            <a href="#contact">
+                <i class="fa-solid fa-envelope"></i>
+                <span>Contact</span>
+            </a>
+            
+            
+        </div>
+        
+    </div>
+    <div class="headshot">
+        <img src ="images/hero-headshot_adwitiya.webp" alt="Adwitiya Sinha headshot">
+    </div>
+</section>
+    
+    <!--section 2: Projects-->
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="projects-grid">
+            <div class="projects-card">
+                <div class ="projects-header">
+                    <h3>NeuralGuard</h3>
+                    <a href="https://github.com/AdwitiyaS/CapstoneProject.git" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+                </div>
+                <p class="projects-desc">
+                    Built an end-to-end fraud detection system analyzing 240,000 transactions 
+                    with 99.96% accuracy, featuring SHAP explainability and LLM-powered insights.
+                </p>
+                <div class="projects-tags">
+                    <span> Python </span>
+                    <span> XGBoost </span>
+                    <span> LLM </span>
+                    <span> FastAPI </span>
+                    <span> React </span>
+                    <span> SHAP </span>
+                </div>
+            </div>
+
+            <div class="projects-card">
+                <div class ="projects-header">
+                    <h3>Checkstyle - Open Source</h3>
+                    <a href="https://github.com/checkstyle/checkstyle/pull/19520" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-github"></i>
+
+                    </a>
+                </div>
+                <p class="projects-desc">
+                    Contributed to Checkstyle, an open-source Java code quality tool, by 
+                    fixed documentation issues and enhancing the WhitespaceAfterCheck, improving code readability
+                    across 9 files, navigating CI-driven workflows and core maintainer review.
+                </p>
+                <div class="projects-tags">
+                    <span> Java </span>
+                    <span> Git</span>
+                    <span>CI/CD</span>
+                    <span> Open Source </span>
+                    <span> Code Quality </span>
+                    <span> Checkstyle </span>
+                </div>
+            </div>
+
+            <div class="projects-card">
+                <div class ="projects-header">
+                    <h3>Emotion-Aware Doodle</h3>
+                    <a href="https://github.com/Emotion-Aware/Emotion-Aware-Doodler-Reader" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+                </div>
+                <p class="projects-desc">
+                    Developed an emotion-aware doodle reader that uses Neural network classifying 4 emotional states from children's 
+                    hand-drawn doodles by analyzing stroke speed, pressure, and spatial patterns.
+                </p>
+                <div class="projects-tags">
+                    <span> Python </span>
+                    <span>Neural Networks</span>
+                    <span> Image Processing</span>
+                    <span> OpenCV </span>
+                    <span> Machine Learning </span>
+                    <span> Emotion Recognition </span>
+                </div>
+            </div>
+
+            
+        </div>
+    </section>
+
+    <!--section 3: Skills-->
+    
+    <section id="skills">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+            <div class="skills-category">
+                <h3>AI / ML</h3>
+                <ul>
+                    <li><i class="fa-solid fa-brain"></i> LLM Integration</li>
+                    <li><i class="fa-solid fa-language"></i> NLP</li>
+                    <li><i class="fa-solid fa-robot"></i> Machine Learning</li>
+                    <li><i class="fa-solid fa-network-wired"></i> Neural Networks</li>
+                    <li><i class="fa-solid fa-chart-bar"></i> SHAP Explainability</li>
+                    <li><i class="fa-solid fa-eye"></i> Computer Vision</li>
+                </ul>
+            </div>
+
+            <div class="skills-category">
+                <h3>Languages</h3>
+                <ul>
+                    <li><i class="fa-brands fa-python"></i> Python</li>
+                    <li><i class="fa-brands fa-java"></i> Java</li>
+                    <li><i class="fa-brands fa-js"></i> JavaScript</li>
+                    <li><i class="fa-brands fa-html5"></i> HTML</li>
+                    <li><i class="fa-brands fa-css3"></i> CSS</li>
+                </ul>
+            </div>
+
+            <div class="skills-category">
+                <h3>Tools & Frameworks</h3>
+                <ul>
+                    <li><i class="fa-solid fa-bolt"></i> XGBoost</li>
+                    <li><i class="fa-solid fa-rocket"></i> FastAPI</li>
+                    <li><i class="fa-brands fa-react"></i> React</li>
+                    <li><i class="fa-solid fa-eye"></i> OpenCV</li>
+                    <li><i class="fa-brands fa-git-alt"></i> Git</li>
+                    <li><i class="fa-solid fa-arrows-spin"></i> CI/CD</li>
+                </ul>
+            </div>
+            <div class="skills-category">
+                <h3>Cloud & Deployment</h3>
+                <ul>
+                    <li><i class="fa-brands fa-google"></i> Google Cloud</li>
+                    <li><i class="fa-solid fa-train"></i> Railway</li>
+                    <li><i class="fa-solid fa-database"></i> MongoDB Atlas</li>
+                    <li><i class="fa-solid fa-plug"></i> REST APIs</li>
+                    <li><i class="fa-brands fa-node-js"></i> Node.js</li>
+                    <li><i class="fa-solid fa-leaf"></i> MongoDB</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <!--section 4: Research-->
+    <section id="research">
+        <h2>Research</h2>
+        <div class="research-card">
+            <div class="research-header">
+                <div>
+                    <h3>ML-Driven PRESENT Optimization</h3>
+                    <p class="research-meta">Co-author · Submitted to IEEE Conference 2026 · NIIT University</p>
+                </div>
+                <i class="fa-solid fa-file-lines"></i>
+            </div>
+            <p class="research-desc">
+                Applied machine learning to optimize the PRESENT lightweight cryptographic 
+                algorithm, improving throughput and reducing latency under varying system 
+                conditions. Contributed to model development, experimental analysis, and 
+                performance benchmarking.
+            </p>
+            <div class="research-tags">
+                <span>Machine Learning</span>
+                <span>Cryptography</span>
+                <span>IEEE</span>
+                <span>Research</span>
+            </div>
+        </div>
+    </section>
+
+    <!--section 5: Achievements-->
+    <section id="achievements">
+        <h2>Achievements & Affiliations</h2>
+        <div class="achievements-list">
+
+            <div class="achievement-item">
+                <i class="fa-solid fa-trophy"></i>
+                <div>
+                    <h3>Naukri Campus Young Turks 2025</h3>
+                    <p>Secured 95.23 percentile in India's largest national-level skill assessment</p>
+                </div>
+            </div>
+
+            <div class="achievement-item">
+                <i class="fa-solid fa-users"></i>
+                <div>
+                    <h3>Vox Technica — NIIT University</h3>
+                    <p>Led team shortlisted as 1 of 13 teams university-wide for Creative Writing Assistant project</p>
+                </div>
+            </div>
+
+            <div class="achievement-item">
+                <i class="fa-brands fa-google"></i>
+                <div>
+                    <h3>Google Women Techmakers</h3>
+                    <p>Active member of Google's global community for women in technology</p>
+                </div>
+            </div>
+
+            <div class="achievement-item">
+                <i class="fa-brands fa-amazon"></i>
+                <div>
+                    <h3>Amazon WoW</h3>
+                    <p>Selected mentee in Amazon's Women of the World program</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!--section 4: Contact-->
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>
+            I'm always open to connecting and discussing potential opportunities. Feel free to reach out to me via email or connect with me on LinkedIn!
+        </p>
+        <div class="contact-links">
+            <a href="mailto:adwitiyasinha25@gmail.com" class="contact-card">
+
+                <i class="fa-solid fa-envelope"></i>
+                <div class="contact-info">
+                    <span>Email</span>
+                    <p>adwitiyasinha25@gmail.com</p>
+                </div>
+            </a>
+            <a href="https://github.com/AdwitiyaS" target="_blank" rel="noopener noreferrer" class="contact-card">
+
+                <i class="fa-brands fa-github"></i>
+                <div class="contact-info">
+                    <span>GitHub</span>
+                    <p>github.com/AdwitiyaS</p>
+                </div>
+            </a>
+            <a href="https://www.linkedin.com/in/adwitiya-sinha-" target="_blank" rel="noopener noreferrer" class="contact-card">
+
+                <i class="fa-brands fa-square-linkedin"></i>
+                <div class="contact-info">
+                    <span>LinkedIn</span>
+                    <p>linkedin.com/in/adwitiya-sinha-</p>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    </main>
+    <footer>
+        <p>&copy; 2026 Adwitiya Sinha. All rights reserved.</p>
+    </footer>
+</body>
+</html>
